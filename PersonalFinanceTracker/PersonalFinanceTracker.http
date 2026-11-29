@@ -1,3 +1,16 @@
 @PersonalFinanceTracker_HostAddress = http://localhost:5133
 
 ###
+
+# Correct response - 201 Created
+POST {{PersonalFinanceTracker_HostAddress}}/api/account
+Content-Type: application/json
+
+{ "name": "Monobank", "currency": 0, "initialBalance": 1000 }
+
+
+### Correct response - 422 Unprocessable Entity
+POST {{PersonalFinanceTracker_HostAddress}}/api/account
+Content-Type: application/json
+
+{ "name": "", "currency": 0, "initialBalance": -50 }
