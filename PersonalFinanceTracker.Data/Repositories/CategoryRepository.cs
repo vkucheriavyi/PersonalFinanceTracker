@@ -10,7 +10,7 @@ namespace PersonalFinanceTracker.Data.Repositories
         private readonly PersonalFinanceTrackerDbContext _dbContext;
         public CategoryRepository(PersonalFinanceTrackerDbContext dbContext) { _dbContext = dbContext; }
 
-        public async Task CreateAsync(Category category, CancellationToken cancellationToken = default) =>
+        public async Task AddAsync(Category category, CancellationToken cancellationToken = default) =>
             await _dbContext.Categories.AddAsync(category, cancellationToken);
 
         public async Task<Category?> GetByIdAsync(int id, CancellationToken cancellationToken = default) =>
