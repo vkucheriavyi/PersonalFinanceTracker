@@ -6,7 +6,7 @@ namespace PersonalFinanceTracker.UI.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
-    public class AccountController : ControllerBase
+    public sealed class AccountController : ControllerBase
     {
         private readonly ISender _sender;
 
