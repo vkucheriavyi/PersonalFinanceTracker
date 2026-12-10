@@ -14,3 +14,34 @@ POST {{PersonalFinanceTracker_HostAddress}}/api/account
 Content-Type: application/json
 
 { "name": "", "currency": 0, "initialBalance": -50 }
+
+###
+POST {{PersonalFinanceTracker_HostAddress}}/api/category
+Content-Type: application/json
+
+{ "name": "Groceries", "type": 1 }
+
+### 3. Add spending money via Monobank (AccountId = 1, CategoryId = 1, Expense = 1)
+POST {{PersonalFinanceTracker_HostAddress}}/api/transaction
+Content-Type: application/json
+
+{
+  "accountId": 1,
+  "categoryId": 1,
+  "type": 1,
+  "amount": 250.50,
+  "description": "Silpo"
+}
+
+### 4. Make a multi-currency transfer from USD (Id = 2) to UAH (Id = 1), Transfer = 2
+POST {{PersonalFinanceTracker_HostAddress}}/api/transaction
+Content-Type: application/json
+
+{
+  "accountId": 2,
+  "targetAccountId": 1,
+  "type": 2,
+  "amount": 100,
+  "exchangeRate": 41.5,
+  "description": "Currency exchange"
+}
