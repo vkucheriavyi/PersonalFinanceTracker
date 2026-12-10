@@ -1,6 +1,6 @@
 ﻿using FluentValidation;
 
-namespace PersonalFinanceTracker.Application.Features.Categories.Commands.CreateCategory
+namespace PersonalFinanceTracker.Application.Features.Categories.CreateCategory
 {
     public sealed class CreateCategoryValidator : AbstractValidator<CreateCategoryCommand>
     {

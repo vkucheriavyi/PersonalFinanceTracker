@@ -1,7 +1,7 @@
 ﻿using MediatR;
 using PersonalFinanceTracker.Constants.Enums;
 
-namespace PersonalFinanceTracker.Application.Features.Accounts.Commands.CreateTransaction
+namespace PersonalFinanceTracker.Application.Features.Transactions.CreateTransaction
 {
     public sealed record CreateTransactionCommand(
         int AccountId,

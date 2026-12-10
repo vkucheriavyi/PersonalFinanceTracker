@@ -2,7 +2,7 @@
 using PersonalFinanceTracker.Abstractions.Repositories;
 using PersonalFinanceTracker.Domain.Entities;
 
-namespace PersonalFinanceTracker.Application.Features.Categories.Commands.CreateCategory
+namespace PersonalFinanceTracker.Application.Features.Categories.CreateCategory
 {
     public sealed class CreateCategoryHandler : IRequestHandler<CreateCategoryCommand, int>
     {

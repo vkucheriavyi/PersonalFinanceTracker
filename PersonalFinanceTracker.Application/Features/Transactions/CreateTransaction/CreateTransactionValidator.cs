@@ -1,7 +1,7 @@
 ﻿using FluentValidation;
 using PersonalFinanceTracker.Constants.Enums;
 
-namespace PersonalFinanceTracker.Application.Features.Accounts.Commands.CreateTransaction
+namespace PersonalFinanceTracker.Application.Features.Transactions.CreateTransaction
 {
     public sealed class CreateTransactionValidator : AbstractValidator<CreateTransactionCommand>
     {

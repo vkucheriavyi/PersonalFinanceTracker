@@ -3,7 +3,7 @@ using PersonalFinanceTracker.Abstractions.Repositories;
 using PersonalFinanceTracker.Domain.Entities;
 using PersonalFinanceTracker.Domain.Exceptions;
 
-namespace PersonalFinanceTracker.Application.Features.Accounts.Commands.CreateTransaction
+namespace PersonalFinanceTracker.Application.Features.Transactions.CreateTransaction
 {
     public sealed class CreateTransactionHandler : IRequestHandler<CreateTransactionCommand, int>
     {
